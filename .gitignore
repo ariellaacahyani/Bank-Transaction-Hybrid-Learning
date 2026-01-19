@@ -1,0 +1,19 @@
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Python Cache ---
+__pycache__/
+*.pyc
+
+# --- System Files ---
+Thumbs.db
+.DS_Store
+
+# --- Environment ---
+env/
+venv/
+.env
+
+*.zip
+*.rar
